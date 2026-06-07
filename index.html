@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>快快浏览器 - 快上加快的极速浏览体验 | 快快浏览器官方下载</title>
+<meta name="description" content="快快浏览器，双引擎加速技术，比快更快。启动快、加载快、下载快，全方位极速体验。免费下载快快浏览器。">
+<meta name="keywords" content="快快浏览器,快快下载,双核浏览器,极速浏览器,快速上网浏览器">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; background: #fffbeb; color: #1f2937; line-height: 1.7; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+header { padding: 20px 0; position: absolute; top: 0; left: 0; right: 0; z-index: 100; }
+.logo { font-size: 28px; font-weight: 900; color: #1f2937; display: flex; align-items: center; gap: 6px; }
+.logo .kk { display: flex; }
+.logo .kk span { width: 36px; height: 36px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 18px; }
+.logo .kk span:first-child { background: #f59e0b; }
+.logo .kk span:last-child { background: #ef4444; animation-delay: 0.2s; }
+.hero { padding: 120px 0 80px; text-align: center; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(245,158,11,0.1) 0%, transparent 70%); top: -200px; left: 50%; transform: translateX(-50%); }
+.hero h1 { font-size: clamp(34px, 6vw, 56px); font-weight: 900; position: relative; margin-bottom: 16px; }
+.hero h1 .yellow { color: #f59e0b; }
+.hero h1 .red { color: #ef4444; }
+.hero p { color: #6b7280; font-size: 17px; max-width: 580px; margin: 0 auto 36px; }
+.speed-demo { display: flex; justify-content: center; gap: 40px; margin-bottom: 36px; flex-wrap: wrap; }
+.speed-item { text-align: center; }
+.speed-item .circle { width: 100px; height: 100px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0 auto 12px; }
+.speed-item .circle.start { background: #fef3c7; }
+.speed-item .circle.load { background: #fee2e2; }
+.speed-item .circle .value { font-size: 32px; font-weight: 900; }
+.speed-item .circle.start .value { color: #f59e0b; }
+.speed-item .circle.load .value { color: #ef4444; }
+.speed-item .circle .label { font-size: 12px; color: #6b7280; margin-top: -4px; }
+.cards { padding: 60px 0; }
+.cards h2 { text-align: center; font-size: 28px; margin-bottom: 40px; }
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.card { background: #fff; border-radius: 16px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); transition: all 0.3s; position: relative; overflow: hidden; }
+.card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+.card:nth-child(1)::before { background: linear-gradient(90deg, #f59e0b, #ef4444); }
+.card:nth-child(2)::before { background: linear-gradient(90deg, #8b5cf6, #6366f1); }
+.card:nth-child(3)::before { background: linear-gradient(90deg, #10b981, #059669); }
+.card:nth-child(4)::before { background: linear-gradient(90deg, #06b6d4, #0891b2); }
+.card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+.card .emoji { font-size: 32px; margin-bottom: 12px; }
+.card h3 { font-size: 17px; margin-bottom: 8px; }
+.card p { color: #6b7280; font-size: 14px; }
+.cta-section { padding: 80px 0; text-align: center; background: #fff; }
+.cta-section h2 { font-size: 30px; margin-bottom: 8px; }
+.cta-section .sub { color: #6b7280; margin-bottom: 32px; }
+.btn-group { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.btn { padding: 14px 30px; border-radius: 12px; font-size: 16px; font-weight: 700; text-decoration: none; transition: all 0.3s; }
+.btn-yellow { background: #f59e0b; color: #1f2937; }
+.btn-yellow:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(245,158,11,0.3); }
+.btn-red { background: #ef4444; color: #fff; }
+.btn-red:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(239,68,68,0.3); }
+footer { background: #1f2937; padding: 40px 0; text-align: center; }
+footer p { color: #9ca3af; font-size: 13px; }
+.pc-only { display: inline-flex; }
+.mobile-only { display: none; }
+@media (max-width: 768px) {
+  .speed-demo { gap: 20px; }
+  .speed-item .circle { width: 80px; height: 80px; }
+  .speed-item .circle .value { font-size: 24px; }
+  .pc-only { display: none; }
+  .mobile-only { display: inline-flex; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="logo"><div class="kk"><span>快</span><span>快</span></div>浏览器</div>
+  </div>
+</header>
+<section class="hero">
+  <div class="container">
+    <h1>快<span class="yellow">快</span><span class="red">浏览</span>器</h1>
+    <p>双快引擎，双重加速。启动比别人快一步，加载比别人快一倍。快快浏览器，让等待成为过去式。</p>
+    <div class="speed-demo">
+      <div class="speed-item"><div class="circle start"><div class="value">0.2s</div><div class="label">冷启动</div></div></div>
+      <div class="speed-item"><div class="circle load"><div class="value">0.8s</div><div class="label">页面加载</div></div></div>
+    </div>
+  </div>
+</section>
+<section class="cards">
+  <div class="container">
+    <h2>快快在哪里？</h2>
+    <div class="cards-grid">
+      <div class="card"><div class="emoji">&#128640;</div><h3>启动快</h3><p>采用预加载技术，冷启动仅需0.2秒，秒开即用，无需等待。</p></div>
+      <div class="card"><div class="emoji">&#9889;</div><h3>加载快</h3><p>双引擎并行渲染，网页内容瞬间呈现，复杂页面也能流畅加载。</p></div>
+      <div class="card"><div class="emoji">&#128229;</div><h3>下载快</h3><p>多线程下载加速，大文件下载速度提升300%，支持断点续传。</p></div>
+      <div class="card"><div class="emoji">&#128268;</div><h3>同步快</h3><p>云端秒级同步书签、密码、历史记录，多设备无缝切换。</p></div>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="container">
+    <h2>比快更快，就是快快</h2>
+    <p class="sub">免费下载快快浏览器，体验什么叫真正的快</p>
+    <div class="btn-group">
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="btn btn-yellow pc-only">&#128421; Windows 免费下载</a>
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="btn btn-yellow mobile-only">&#128241; Android 下载</a>
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="btn btn-red">macOS 下载</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container"><p>&copy; 2026 快快浏览器 版权所有 | 快上加快 · 快快出品</p></div>
+</footer>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"Ju40pEfBnabx2cSK",ck:"Ju40pEfBnabx2cSK"})</script>
+</body>
+</html>
